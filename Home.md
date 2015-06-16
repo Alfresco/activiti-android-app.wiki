@@ -4,6 +4,8 @@
 
 Alfresco Activiti provides highly scalable workflow and Business Process Management services in the Cloud and on-premises. With the Alfresco Activiti mobile application you can view your task lists, complete forms and collaborate with others. You can start new processes, attaching files, photos or videos for simple review and approve workflow or support more complex business processes (complete with integrations to others systems). At any time, you can involve other people to collaborate to help complete a task. Alfresco Activiti supports shared task queues and the full process capabilities of the BPMN standard.
 
+*NB: Activiti Mobile is currently in* ***Early Access mode***. *It evolves as you use them, as you give feedback, and as the developers update and add content. We like to think app development as services that grow and evolve with the involvement of the community.*
+
 ## Where can I find it ?
 
 <a href="https://play.google.com/store/apps/details?id=com.activiti.android.app">
@@ -12,15 +14,17 @@ Alfresco Activiti provides highly scalable workflow and Business Process Managem
 </a>
 
 
-## How to Build it ?
-
-Details on building can be found on the [Getting Started](https://github.com/Alfresco/activiti-android-app/wiki/Getting-Started) page of the wiki.
-
 ## Where is the documentation ?
 
 Activiti Mobile user documentation can be found on [User Guide Wiki Page](https://github.com/Alfresco/activiti-android-app/wiki/User-Guide).
 
 More information about Activiti can be found on our [Alfresco doc portal](http://docs.alfresco.com/activiti/topics/welcome.html), on our [website](https://www.alfresco.com/products/activiti) and [project wiki](https://github.com/Alfresco/activiti-android-app/wiki).
+
+
+## How to Build it ?
+
+Details on building can be found on the [Getting Started](https://github.com/Alfresco/activiti-android-app/wiki/Getting-Started) page of the wiki.
+
 
 ## If I need help ?
 
