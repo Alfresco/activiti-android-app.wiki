@@ -18,8 +18,9 @@ Details on building can be found on the [Getting Started](https://github.com/Alf
 
 ## Where is the documentation ?
 
-User documentation can be found on [User Guide Wiki Page](https://github.com/Alfresco/activiti-android-app/wiki/User-Guide).
+Activiti Mobile user documentation can be found on [User Guide Wiki Page](https://github.com/Alfresco/activiti-android-app/wiki/User-Guide).
 
+More information about Activiti can be found on our [Alfresco doc portal](http://docs.alfresco.com/activiti/topics/welcome.html), on our [website](https://www.alfresco.com/products/activiti) and [project wiki](https://github.com/Alfresco/activiti-android-app/wiki).
 
 ## If I need help ?
 
