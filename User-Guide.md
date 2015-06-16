@@ -146,6 +146,15 @@ At any time you can tap **Save Form** (only available since Activiti BPM Suite 1
 
 After filling the form, you can tap one **Outcomes** button. The default  task outcome is "complete" if none has been defined.
 
+#### IMPORTANT Limitations
+
+In Activiti Mobile some field types are currently unsupported. Some of them are not supported because of the app version or the Activiti server version.
+
+The list of unsupported field are listed below:
+* Dynamic Table
+* Upload Field with Link setting (supported with Activiti BPM Suite 1.2.2)
+* Upload Field with Google Drive integration is not supported
+
 
 ## Processes List 
 
