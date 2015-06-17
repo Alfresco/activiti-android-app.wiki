@@ -7,7 +7,7 @@ Activiti Mobile works against
  * **1.2.2** is the **recommended** version as it provides better support for mobile devices.
 * **Android 4.4+**
  * Kitkat, Lollipop, Android M
-* Alfresco Mobile 1.5.1 (Optional)
+* **Alfresco Mobile 1.5.1** (Optional)
 
 # Setting up Activiti Mobile
 
