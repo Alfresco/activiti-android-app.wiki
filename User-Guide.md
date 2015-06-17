@@ -7,6 +7,7 @@ Activiti Mobile works against
  * **1.2.2** is the **recommended** version as it provides better support for mobile devices.
 * **Android 4.4+**
  * Kitkat, Lollipop, Android M
+* Alfresco Mobile 1.5.1 (Optional)
 
 # Setting up Activiti Mobile
 
@@ -212,7 +213,7 @@ Tap one of it to display account settings.
 
 * **Details**: Edit the account details.
 
-#### Alfresco Integration
+### Alfresco Integration
 
 If your Activiti administrator has defined an integration with Alfresco One onPremise, you will be able to retrieve integration information here.
 
@@ -225,13 +226,38 @@ Activiti Mobile supports 3 integration modes
 
 You can define the integration level by tapping the 3 dots menu next to each row. 
 
-**Setting up Alfresco Mobile Integration**
+#### Setting up Alfresco Mobile Integration
 
-TODO
+*NB: This documentation section requires* ***Alfresco Mobile 1.5.1 or later*** *and at least one Activiti Alfresco integration on Activiti Webapp*
 
-## FAQ
+Regarding the order of installation between Alfresco & Activiti Mobile you should encounter different use case as explained below
 
-TODO
+**Alfresco Mobile installed prior to Activiti Mobile** 
+
+If you had Alfresco Mobile installed prior to the installation of Activiti Mobile and if the Alfresco username & URL are identical **you have nothing to do**. The setup is done automatically and you should see the Alfresco Icon displayed next to your integration row with the mention *Linked to Alfresco Mobile*
+
+**Activiti Mobile installed prior to Alfresco Mobile**
+
+In this case when you open your account settings you need to 
+* Tap the three dots menu next to the integration row
+* Choose Link to Alfresco Mobile
+* The app prompt if you want to install Alfresco Mobile from the Google PLay Store. Tap **Go To PLay store**
+* Install the application and Go back to Activiti Mobile
+* Now the screen displays **Alfresco Account not found!** and propose to **Select or create Alfresco Account**. Just tap the button
+* Alfresco Mobile login screen is now displayed. You just have to enter your password and tap **Connexion** 
+* Your Alfresco account has been created and if you go back to Activiti Mobile the screen displays **Alfresco Account found!**. Just tap **Confirm**
+* The integration is done and you should see the Alfresco Icon displayed next to your integration row with the mention *Linked to Alfresco Mobile*
+
+**Manage Alfresco Mobile Integration**
+
+In some case you might need to change the integration to revert to another mode or to update the account associated. 
+
+In this case when you open your account settings you need to 
+* Tap the three dots menu next to the integration row
+* Choose 
+ * **Remove Link** to disable the integration 
+ * **Remove Link** & **Link to Alfresco Mobile** to update your Alfresco information
+ * **Remove Link** & **Link to Web Browser** to use your web browser to access Alfresco linked Content
 
 
 # Copyright
