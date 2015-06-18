@@ -16,7 +16,6 @@ First you need to configure the type in gradle.properties
 Next you need to change Build Variant Type
 * Open Build Variants View
 * Select **customRelease** for **activiti-app** project
-
 * Wait the end of the automatic build
 * Launch the application
 * APK is available at **Root project folder\activiti-app\build\outputs\apk**
@@ -26,7 +25,7 @@ Next you need to change Build Variant Type
 
 #### In command line
 * Open a Command Prompt in root project folder
-* Tap and execute **gradlew assembleCustomRelease -PDEFAULT_PUBLISH=release **
+* Tap and execute **gradlew assembleCustomRelease -PDEFAULT_PUBLISH=release**
 * Wait the end of the build
 * Go to **Root project folder\activiti-app\build\outputs\apk**
 * Your application file is : **activiti-app-custom-release-X.X.X-SNAPSHOT.apk**
