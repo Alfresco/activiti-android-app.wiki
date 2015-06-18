@@ -8,6 +8,12 @@ Even if it's possible to create the Android application via Gradle command line,
 #### In Android Studio
 Please follow the [[Prerequisites]] if you haven't Android Studio installed and configured.
 
+
+First you need to configure the type in gradle.properties
+* Open **gradle.properties** file
+* Find **DEFAULT_PUBLISH** key and replace **debug** value by **release** (if necessary)
+
+Next you need to change Build Variant Type
 * Open Build Variants View
 * Select **customRelease** for **activiti-app** project
 
@@ -16,9 +22,11 @@ Please follow the [[Prerequisites]] if you haven't Android Studio installed and 
 * APK is available at **Root project folder\activiti-app\build\outputs\apk**
 * Your application file is : **activiti-app-custom-release-X.X.X-SNAPSHOT.apk**
 
+*NB: The application can be build on Debug Mode or Release Mode. In Debug you can replace all previous mentions of* ***release*** & ***customRelease*** by ***debug*** and ***customDebug***.
+
 #### In command line
 * Open a Command Prompt in root project folder
-* Tap and execute **gradlew assembleCustomRelease**
+* Tap and execute **gradlew assembleCustomRelease -PDEFAULT_PUBLISH=release **
 * Wait the end of the build
 * Go to **Root project folder\activiti-app\build\outputs\apk**
 * Your application file is : **activiti-app-custom-release-X.X.X-SNAPSHOT.apk**
